@@ -1,0 +1,110 @@
+/* Basic Styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background-color: #f4f4f4;
+    color: #333;
+}
+
+/* Header & Navigation*/
+header {
+    background-color: #333;
+    color: white;
+    padding: 15px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.nav-links a {
+    color: white;
+    text-decoration: none;
+    transition: color 0.3s;
+}
+
+.nav-links a:hover {
+    color: #00bcd4;
+}
+
+/* Hero Section*/
+.hero {
+    text-align: center;
+    padding: 40px 20px;
+    background-color: #00bcd4;
+    color: white;
+}
+
+/* Services Section */
+.services {
+    display: flex;
+    justify-content: space-around;
+    padding: 20px;
+    flex-wrap: wrap;
+}
+
+.service {
+    background-color: white;
+    padding: 20px;
+    margin: 10px;
+    width: 250px;
+    text-align: center;
+    border-radius: 8px;
+    transition: transform 0.3s, background-color 0.3s;
+}
+
+.service:hover {
+    transform: scale(1.05);
+    background-color: #e0f7fa;
+}
+
+/* Form */
+.cta-form {
+    text-align: center;
+    padding: 20px;
+}
+
+.cta-form input {
+    padding: 10px;
+    width: 60%;
+    max-width: 300px;
+    margin-bottom: 10px;
+}
+
+.cta-form button {
+    padding: 10px 20px;
+    background-color: #333;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+
+.cta-form buttom:hover {
+    background-color: #00bcd4
+}
+
+/* Footer */
+footer {
+    text-align: center;
+    padding: 15px;
+    background-color: #333;
+    color: white;
+    margin-top: 20px;
+}
+
+/* Mobile Design */
+@media (max-width: 768px) {
+    .services {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    header {
+        flex-direction: column;
+        gap: 10px;
+    }
+}
